@@ -12,7 +12,7 @@
 
 ## お問い合わせ
 
-【お問い合わせ先】
+メール：[kashiris.app@gmail.com](mailto:kashiris.app@gmail.com)
 
 ---
 

@@ -82,4 +82,4 @@ Google による情報の取り扱いについては、次のページをご覧�
 
 このポリシーや本アプリについてのお問い合わせは、次の連絡先までお願いします。
 
-【お問い合わせ先】
+メール：[kashiris.app@gmail.com](mailto:kashiris.app@gmail.com)
